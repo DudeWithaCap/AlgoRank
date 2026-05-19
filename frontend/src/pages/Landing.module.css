@@ -1,0 +1,193 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 2rem;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: rgba(10, 14, 23, 0.9);
+  backdrop-filter: blur(8px);
+  z-index: 10;
+}
+
+.logo {
+  font-family: var(--font-code);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.logo span { color: var(--accent); }
+
+.navLinks { display: flex; gap: 0.75rem; align-items: center; }
+
+.navBtn {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  transition: color 0.2s, border-color 0.2s;
+}
+.navBtn:hover { color: var(--text); border-color: var(--text-muted); }
+
+.navBtnAccent {
+  background: var(--accent);
+  border: none;
+  color: #0a0e17;
+  padding: 0.5rem 1.25rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  transition: background 0.2s, transform 0.1s;
+}
+.navBtnAccent:hover { background: var(--accent-dim); transform: translateY(-1px); }
+
+.hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 5rem 1rem 4rem;
+}
+
+.heroLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1.25rem;
+  border: 1px solid rgba(0, 255, 136, 0.3);
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+}
+
+.heroTitle {
+  font-family: var(--font-code);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--text);
+  margin-bottom: 1.5rem;
+}
+
+.accent { color: var(--accent); }
+
+.heroSub {
+  font-size: 1.125rem;
+  color: var(--text-muted);
+  max-width: 520px;
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+}
+
+.heroBtns { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+
+.btnPrimary {
+  background: var(--accent);
+  color: #0a0e17;
+  border: none;
+  padding: 0.875rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  transition: background 0.2s, transform 0.1s;
+}
+.btnPrimary:hover { background: var(--accent-dim); transform: translateY(-2px); }
+
+.btnSecondary {
+  background: none;
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 0.875rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s, transform 0.1s;
+}
+.btnSecondary:hover { border-color: var(--text-muted); transform: translateY(-2px); }
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  padding: 3rem 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.feature {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.75rem;
+  text-align: center;
+  transition: border-color 0.2s;
+}
+.feature:hover { border-color: rgba(0, 255, 136, 0.3); }
+
+.featureIcon { font-size: 2rem; margin-bottom: 1rem; }
+
+.feature h3 {
+  font-family: var(--font-code);
+  font-size: 1rem;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+}
+
+.feature p { font-size: 0.875rem; color: var(--text-muted); line-height: 1.6; }
+
+.levels {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.sectionTitle {
+  font-family: var(--font-code);
+  font-size: 1.75rem;
+  color: var(--text);
+  margin-bottom: 2rem;
+}
+
+.levelCards {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.levelCard {
+  background: var(--bg-card);
+  border: 1px solid;
+  border-radius: 10px;
+  padding: 1.25rem 1.75rem;
+  min-width: 140px;
+  text-align: center;
+}
+
+.levelName { font-family: var(--font-code); font-weight: 700; font-size: 1rem; margin-bottom: 0.4rem; }
+.levelXp { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.2rem; }
+.levelTasks { font-size: 0.75rem; color: var(--text-muted); }
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 2rem;
+  border-top: 1px solid var(--border);
+  margin-top: auto;
+}
+
+.footerSub { font-size: 0.8rem; color: var(--text-muted); }

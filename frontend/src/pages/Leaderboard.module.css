@@ -1,0 +1,132 @@
+.page { min-height: 100vh; }
+
+.topBar {
+  display: flex;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  gap: 1rem;
+}
+
+.back {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  transition: color 0.2s;
+}
+.back:hover { color: var(--text); }
+
+.title {
+  font-family: var(--font-code);
+  font-size: 1.25rem;
+  color: var(--text);
+  margin: 0 auto;
+}
+
+.profileBtn {
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  padding: 0.4rem 1rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  transition: color 0.2s, border-color 0.2s;
+}
+.profileBtn:hover { color: var(--text); border-color: var(--text-muted); }
+
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.loadingRow {
+  display: flex;
+  justify-content: center;
+  padding: 4rem;
+}
+
+.spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid var(--border);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.th {
+  text-align: left;
+  padding: 0.875rem 1rem;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+  font-weight: 700;
+}
+
+.row, .myRow {
+  transition: background 0.15s;
+}
+.row:hover { background: var(--bg-surface); }
+.myRow { background: rgba(0, 255, 136, 0.04); }
+
+.td {
+  padding: 0.875rem 1rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.875rem;
+  color: var(--text);
+  vertical-align: middle;
+}
+.table tbody tr:last-child .td { border-bottom: none; }
+
+.rank {
+  font-family: var(--font-code);
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+.topRank { font-size: 1.125rem; }
+
+.username {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.youBadge {
+  margin-left: 0.5rem;
+  padding: 0.15rem 0.5rem;
+  background: rgba(0, 255, 136, 0.15);
+  border: 1px solid rgba(0, 255, 136, 0.3);
+  border-radius: 999px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--accent);
+  font-family: var(--font-code);
+}
+
+.statusBadge {
+  padding: 0.2rem 0.6rem;
+  border: 1px solid;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  font-family: var(--font-code);
+}
+
+.xp {
+  font-family: var(--font-code);
+  font-weight: 700;
+  color: var(--accent);
+}

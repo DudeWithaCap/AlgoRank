@@ -1,0 +1,129 @@
+.wrap {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.levelInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.currentLevel {
+  font-family: var(--font-code);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.arrow { color: var(--text-muted); font-size: 0.875rem; }
+
+.nextLevel {
+  font-family: var(--font-code);
+  font-size: 0.875rem;
+  font-weight: 600;
+  opacity: 0.7;
+}
+
+.xpInfo { display: flex; align-items: baseline; gap: 0.25rem; }
+
+.xpCurrent {
+  font-family: var(--font-code);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+.xpSep { color: var(--text-muted); font-size: 0.875rem; }
+.xpNext { font-family: var(--font-code); font-size: 0.8rem; color: var(--text-muted); }
+.maxed { font-family: var(--font-code); font-size: 0.875rem; color: var(--warning); }
+
+.trackWrap {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.track {
+  flex: 1;
+  height: 12px;
+  background: var(--bg-surface);
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.shine {
+  position: absolute;
+  top: 0; left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+  animation: shine 2.5s infinite;
+}
+@keyframes shine {
+  0% { left: -100%; }
+  100% { left: 200%; }
+}
+
+.pct {
+  font-family: var(--font-code);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  min-width: 32px;
+  text-align: right;
+}
+
+.milestones {
+  display: flex;
+  justify-content: space-between;
+}
+
+.milestone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  opacity: 0.35;
+  transition: opacity 0.4s;
+  flex: 1;
+}
+.reached { opacity: 1; }
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--border);
+  transition: background 0.4s, box-shadow 0.4s;
+}
+
+.mLabel {
+  font-family: var(--font-code);
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  transition: color 0.4s;
+}
+
+.mXp {
+  font-size: 0.6rem;
+  color: var(--text-muted);
+  opacity: 0.6;
+}
